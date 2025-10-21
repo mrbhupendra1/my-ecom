@@ -1,0 +1,15 @@
+{
+  "name": "my-ecom",
+  "version": "1.0.0",
+  "description": "Simple e-commerce app with Node.js and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Bhupendra Kumar",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
